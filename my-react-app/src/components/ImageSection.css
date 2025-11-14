@@ -1,0 +1,22 @@
+.image-section {
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 40px 20px;
+}
+
+.image-section img {
+  width: 45%;
+}
+
+@media (max-width: 768px) {
+  .image-section {
+    flex-direction: column;
+  }
+
+  .image-section img {
+    width: 80%;
+  }
+}
